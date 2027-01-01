@@ -1,0 +1,6 @@
+{
+  "name": "LÌ XÌ ĐẦU NĂM — Lucky Envelope",
+  "description": "Trò chơi mở bao lì xì đầu năm trực tuyến — nhận lộc may mắn ngẫu nhiên và lời chúc Tết ý nghĩa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

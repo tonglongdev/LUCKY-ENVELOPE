@@ -1,0 +1,253 @@
+You are a senior frontend developer specializing in React, TypeScript, Tailwind CSS, and modern UI/UX implementation.
+I have provided a UI design created with Google Stitch for a Lunar New Year mini web game called LUCKY ENVELOPE.
+Your task is to convert the provided design into a fully functional, responsive React web application.
+1. MOST IMPORTANT: FOLLOW THE PROVIDED DESIGN
+
+
+Carefully analyze the provided Stitch design before writing code.
+
+Reproduce the design as accurately as possible.
+
+Preserve the original layout, spacing, proportions, typography, colors, illustrations, and visual hierarchy.
+
+Do not redesign the interface based on your own preferences.
+
+Do not add unnecessary components or sections.
+
+Do not turn this project into a dashboard or a complex application.
+
+The application must remain a simple single-screen mini game.
+If something is not explicitly defined in the design, use sensible frontend development decisions while maintaining visual consistency.
+2. Technology Stack
+Use:
+
+
+React
+
+TypeScript
+
+Vite
+
+Tailwind CSS
+
+Framer Motion for animations
+
+Lucide React for icons
+Use functional components and React Hooks.
+Keep the code clean, modular, reusable, and easy to maintain.
+Do not use unnecessary libraries.
+3. Core Application Logic
+The application has one primary interaction:
+Open a virtual red envelope and receive random lucky money together with a random Vietnamese New Year greeting.
+Initial state:
+
+
+Display a closed red envelope.
+
+Show the title and subtitle.
+
+Show the "MỞ LÌ XÌ" button.
+
+Do not display the lucky money result yet.
+When the user clicks the envelope or the button:
+
+
+Trigger an envelope-opening animation.
+
+Prevent multiple clicks while the animation is running.
+
+Generate a random lucky money amount.
+
+Generate a random Vietnamese New Year greeting.
+
+Reveal both results together.
+
+Play a confetti animation.
+
+Transition into the result state.
+4. Lucky Money Randomization
+Use exactly these amounts:
+
+
+10,000 VND
+
+20,000 VND
+
+30,000 VND
+
+40,000 VND
+
+50,000 VND
+Implement weighted random selection.
+Suggested probabilities:
+
+
+10,000 VND: 40%
+
+20,000 VND: 30%
+
+30,000 VND: 15%
+
+40,000 VND: 10%
+
+50,000 VND: 5%
+Format amounts using Vietnamese currency notation.
+Example: 50.000 VNĐ.
+Keep the randomization logic in a separate utility function.
+5. Vietnamese New Year Greetings
+Create an array containing at least 30 unique Vietnamese New Year greetings.
+Include:
+
+
+Traditional wishes.
+
+Funny wishes.
+
+Wealth and financial success.
+
+Love and relationships.
+
+Health and happiness.
+
+Career and personal development.
+Requirements:
+
+
+Every envelope opening generates a greeting.
+
+Randomly select a greeting.
+
+Avoid displaying the same greeting consecutively.
+
+Keep greetings in a separate data file.
+The greeting must always appear together with the lucky money amount.
+6. Result State
+After opening the envelope, display:
+
+
+"CHÚC MỪNG NĂM MỚI!"
+
+The lucky money amount in large typography.
+
+The randomly selected New Year greeting.
+
+A visually attractive result presentation.
+The amount and greeting should feel like one combined lucky gift.
+Add two functional buttons:
+A. MỞ LÌ XÌ TIẾP
+
+
+Reset the application to the initial state.
+
+Allow the user to open another envelope.
+
+Generate a completely new amount and greeting.
+
+Play the opening animation again.
+B. CHIA SẺ MAY MẮN
+
+
+Use the Web Share API when supported.
+
+Share both the lucky money amount and greeting.
+
+Example share text:
+"Tôi vừa nhận được 50.000 VNĐ lì xì đầu năm! 🧧 Chúc bạn năm mới phát tài, vạn sự như ý!"
+
+
+Provide a clipboard fallback when Web Share API is unavailable.
+
+Show a small success notification after copying.
+7. Animation Requirements
+Use Framer Motion for smooth animations.
+Implement:
+
+
+Subtle floating animation for the closed envelope.
+
+Hover and tap interactions.
+
+Envelope flap opening animation.
+
+Smooth transition between initial and result states.
+
+Lucky money amount reveal animation.
+
+Greeting fade-in animation.
+
+Gold confetti or sparkle effects.
+Animations should feel smooth and delightful, not excessive.
+Respect prefers-reduced-motion where practical.
+8. Responsive Design
+The application must work properly on:
+
+
+Desktop
+
+Laptop
+
+Tablet
+
+Mobile
+Requirements:
+
+
+Keep the envelope centered.
+
+Maintain correct proportions.
+
+Avoid horizontal scrolling.
+
+Make buttons comfortable to tap on mobile.
+
+Ensure Vietnamese text wraps naturally.
+
+Keep the entire experience visually balanced on smaller screens.
+9. Code Architecture
+Organize the project into a simple, maintainable structure.
+Suggested structure:
+src/ components/ Envelope.tsx LuckyResult.tsx ShareButton.tsx data/ greetings.ts utils/ randomLuckyMoney.ts App.tsx main.tsx index.css
+You may adjust the structure if necessary, but avoid overengineering.
+10. Quality Requirements
+
+
+No TypeScript errors.
+
+No console errors.
+
+No broken imports.
+
+No unnecessary dependencies.
+
+No placeholder buttons.
+
+No fake interactions.
+
+No hardcoded result that repeats every time.
+
+All buttons must work.
+
+Ensure the application runs successfully with npm run dev.
+11. Implementation Instructions
+Work directly from the provided Stitch design.
+First, inspect the existing project files and configuration.
+If a project already exists, preserve its working configuration and modify only what is necessary.
+If the project is empty, initialize the required Vite React TypeScript setup.
+Implement the complete application, not just a code example or a visual mockup.
+After implementation:
+
+
+Check all imports and dependencies.
+
+Verify the randomization logic.
+
+Verify both opening and reset interactions.
+
+Verify the sharing functionality.
+
+Check responsive layouts.
+
+Fix any errors you encounter.
+Do not stop after creating the initial UI.
+The final result must be a fully working mini web game.
+Remember: One screen. One envelope. One click. Random lucky money AND a random New Year greeting. You can hotlink images from the html
